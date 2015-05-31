@@ -1,1 +1,1 @@
-&copy;
+&copy; 2015 - So Long Software. All rights reserved.
