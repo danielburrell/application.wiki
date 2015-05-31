@@ -74,7 +74,7 @@ If not, download and install maven to this directory
 and add it to the windows PATH variable so that running the version check above works.
 
 ## Publishing
-At the git shell, cd into the project directory (workspace\application) and execute the following commands:
+At the git shell, cd into the project directory (workspace\application) and execute the following commands (accepting all the defaults by pressing enter when prompted):
 
 ```
 mvn clean deploy
