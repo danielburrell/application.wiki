@@ -1,4 +1,5 @@
 # Publishing artifacts to Maven central.
+A step by step guide to publishing new versions of this library to maven.
 
 ##Prerequisites
 Confirm that gpg is installed by checking the version at the **Git Shell** prompt:
@@ -52,6 +53,25 @@ Confirm your settings file is present and contains the correct login information
 </settings>
 ```
 
+Confirm an external Maven installation is present on the Path variable:
+```
+mvn --version
+```
+
+Expected Output:
+```
+Apache Maven 3.2.3 (xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx; 2014-08-11T21:58:1
+0+01:00)
+Maven home: D:\apache-maven-3.2.3\bin\..
+Java version: 1.8.xxxx, vendor: Oracle Corporation
+Java home: C:\Program Files\Java\jdk1.8.xxxx\jre
+Default locale: en_GB, platform encoding: Cp1252
+OS name: "windows 7", version: "6.1", arch: "amd64", family: "dos"
+```
+
+If not, download and install maven to this directory 
+**D:\apache-maven-3.2.3**
+and add it to the windows PATH variable so that running the version check above works.
 
 ## Publishing
 At the git shell, cd into the project directory (workspace\application) and execute the following commands:
