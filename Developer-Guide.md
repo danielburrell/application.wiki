@@ -39,7 +39,7 @@ If you don't see the keys present, install Kleopatra, then import the keys from 
 
 Confirm your settings file is present and contains the correct login information:
 
-**D:\Users\username\.m2\settings.xml**
+**D:\Users\username\\.m2\settings.xml**
 
 ```
 <settings>
