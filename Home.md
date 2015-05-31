@@ -4,4 +4,4 @@ Application is a library which provides a set of standard application and config
 # Usage
 
 # Developer Guide
-The developer guide explains how to setup the developer environment and how to publish artifacts to the central repository.
+The [developer guide](Developer-Guide) explains how to setup the developer environment and how to publish artifacts to the central repository.
