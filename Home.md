@@ -63,3 +63,5 @@ mvn clean deploy
 mvn release:clean release:prepare
 mvn release:perform
 ```
+
+This will publish the artifact, solidify the release tag, and increment the snapshot number. Be sure to recommit the new snapshot to git afterwards.
