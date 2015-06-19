@@ -29,19 +29,19 @@ Then when you use the assembly plugin, simply provide AutoSpringAnnotationContex
 
 ```xml
 <programs>
-    <program>
-        <mainClass>uk.co.solong.application.main.AutoSpringAnnotationContextApplication</mainClass>
-        <id>start</id>
-        <jvmSettings>
-            <initialMemorySize>20m</initialMemorySize>
-            <maxMemorySize>256m</maxMemorySize>
-            <maxStackSize>128m</maxStackSize>
-            <systemProperties>
-                <systemProperty>logback.configurationFile=logback-prod.xml</systemProperty>
-                <systemProperty>APP_ENV=prod</systemProperty>
-            </systemProperties>
-        </jvmSettings>
-    </program>
+   <program>
+      <mainClass>uk.co.solong.application.main.AutoSpringAnnotationContextApplication</mainClass>
+      <id>start</id>
+      <jvmSettings>
+         <initialMemorySize>20m</initialMemorySize>
+         <maxMemorySize>256m</maxMemorySize>
+         <maxStackSize>128m</maxStackSize>
+         <systemProperties>
+            <systemProperty>logback.configurationFile=logback-prod.xml</systemProperty>
+            <systemProperty>APP_ENV=prod</systemProperty>
+         </systemProperties>
+      </jvmSettings>
+   </program>
 </programs>
 ```
 
