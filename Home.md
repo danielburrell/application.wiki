@@ -46,7 +46,7 @@ Then when you use the assembly plugin, simply provide AutoSpringAnnotationContex
 ```
 
 ####Advanced examples
-More advanced examples (including handling multiple RootConfiguration classes in the same library/classpath can be found on [this advanced example page]
+More advanced examples (including handling multiple RootConfiguration classes in the same library/classpath can be found on [this advanced example page](Advanced Examples)
 
 
 ##ExplicitSpringAnnotationContextApplication
