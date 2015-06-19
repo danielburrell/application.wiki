@@ -13,8 +13,37 @@ Application is a library which provides a set of standard application and config
 ```
 
 ##AutoSpringAnnotationContextApplication
-The SpringApplication class enables you to start an application context by automatically searching for a @RootConfiguration annotated class. If there are multiple RootConfigurations present, you can set associate a name with each RootConfiguration, and pass this name as an arg.
+The AutoSpringAnnotationContextApplication class enables you to start an application context by automatically searching for a @RootConfiguration annotated class. If there are multiple RootConfigurations present, you can set associate a name with each RootConfiguration, and pass this name as an arg.
 
+Example RootConfiguration class
+```java
+@Import({ PropertyPlaceholderConfig.class, ... })
+@Configuration
+@RootConfiguration
+public class Config {
+
+}
+```
+
+Then when you use the assembly plugin, simply provide AutoSpringAnnotationContextApplication as the main class. No need to pass the name of the RootConfiguration. This is useful since pom files are often overlooked when making refactoring changes such as package moves or renaming classes.
+
+```xml
+<programs>
+    <program>
+        <mainClass>uk.co.solong.application.main.AutoSpringAnnotationContextApplication</mainClass>
+        <id>start</id>
+        <jvmSettings>
+            <initialMemorySize>20m</initialMemorySize>
+            <maxMemorySize>256m</maxMemorySize>
+            <maxStackSize>128m</maxStackSize>
+            <systemProperties>
+                <systemProperty>logback.configurationFile=logback-prod.xml</systemProperty>
+                <systemProperty>APP_ENV=prod</systemProperty>
+            </systemProperties>
+        </jvmSettings>
+    </program>
+</programs>
+```
 
 ##ExplicitSpringAnnotationContextApplication
 The SpringAnnotationContextApplication works by being given the fully qualified name of the Root config as an explicit parameter to the application. The class must exist, or the application will fail.
