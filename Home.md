@@ -8,7 +8,7 @@ Application is a library which provides a set of standard application and config
 <dependency>
     <groupId>uk.co.solong</groupId>
     <artifactId>application</artifactId>
-    <version>0.0.2</version>
+    <version>0.0.5</version>
 </dependency>
 ```
 
