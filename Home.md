@@ -52,7 +52,7 @@ More advanced examples (including handling multiple RootConfiguration classes in
 
 ---
 
-##ExplicitSpringAnnotationContextApplication
+##SpringExplicitAnnotationContextApplication 
 The SpringExplicitAnnotationContextApplication starts an application when given the fully qualified name of the Root configuration class as an explicit arg parameter. The class must exist, or the application will fail.
 
 In the example below, the class com.company.config.Config is explicitly passed as a commandline argument in the maven assembler plugin.
