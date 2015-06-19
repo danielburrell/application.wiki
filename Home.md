@@ -45,9 +45,12 @@ Then when you use the assembly plugin, simply provide AutoSpringAnnotationContex
 </programs>
 ```
 
+That's it! Nothing more to do!
+
 ####Advanced examples
 More advanced examples (including handling multiple RootConfiguration classes in the same library/classpath can be found on [this advanced example page](Advanced Examples)
 
+---
 
 ##ExplicitSpringAnnotationContextApplication
 The SpringExplicitAnnotationContextApplication starts an application when given the fully qualified name of the Root configuration class as an explicit arg parameter. The class must exist, or the application will fail.
