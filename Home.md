@@ -55,7 +55,8 @@ The SpringExplicitAnnotationContextApplication starts an application when given 
 In the example below, the class com.company.config.Config is explicitly passed as a commandline argument in the maven assembler plugin.
 
 ```java
-package com.company.config
+package com.company.config;
+
 @Import({ PropertyPlaceholderConfig.class, ... })
 @Configuration
 public class Config {
