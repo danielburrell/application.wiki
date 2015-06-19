@@ -15,6 +15,7 @@ Application is a library which provides a set of standard application and config
 ##AutoSpringAnnotationContextApplication
 The AutoSpringAnnotationContextApplication class enables you to start an application context by automatically searching for a @RootConfiguration annotated class.
 
+####Single RootConfiguration Example
 Example RootConfiguration class
 ```java
 @Import({ PropertyPlaceholderConfig.class, ... })
@@ -45,6 +46,7 @@ Then when you use the assembly plugin, simply provide AutoSpringAnnotationContex
 </programs>
 ```
 
+####Multiple RootConfiguration Example
 Sometimes if your project houses more than one application, there can be multiple (exclusive) RootConfigurations in the same library. If this is the case, you can associate a name with each RootConfiguration.
 
 ```java
