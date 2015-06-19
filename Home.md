@@ -87,6 +87,7 @@ public class Config {
     </program>
 </programs>
 ```
+---
 
 # Developer Guide
 The [developer guide](Developer-Guide) explains how to setup the developer environment and how to publish artifacts to the central repository.
