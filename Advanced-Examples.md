@@ -1,5 +1,5 @@
 This page outlines some of the more advanced scenarios that don't quite fit onto a quick-start page.
-##Multiple RootConfiguration Example
+##Multiple RootConfiguration
 Sometimes if your project houses more than one application, there can be multiple (exclusive) RootConfigurations in the same library. If this is the case, you can associate a name with each RootConfiguration.
 
 ```java
