@@ -15,7 +15,7 @@ Application is a library which provides a set of standard application and config
 The AutoSpringAnnotationContextApplication class enables you to start an application context by automatically searching for a @RootConfiguration annotated class.
 
 ####Single RootConfiguration Example
-Example RootConfiguration class
+Create your standard SpringConfig class and add @RootConfiguration in addition to the regular spring @Configuration annotation.
 ```java
 @Import({ PropertyPlaceholderConfig.class, ... })
 @Configuration
