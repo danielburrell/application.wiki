@@ -86,3 +86,6 @@ mvn release:perform
 ```
 
 This will publish the artifact, solidify the release tag, and increment the snapshot number. Be sure to recommit the new snapshot to git afterwards.
+
+## Artifacts
+Artifacts can be managed at https://oss.sonatype.org/
