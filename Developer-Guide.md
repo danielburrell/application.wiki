@@ -51,6 +51,8 @@ uid       [ultimate] Daniel Burrell (Release Owner) <daniel@solong.co.uk>
 
 If you don't see the keys present, install Kleopatra, then import the keys from secure storage.
 
+### Maven settings.xml
+
 Confirm your settings file is present and contains the correct login information:
 
 **D:\Users\username\\.m2\settings.xml**
