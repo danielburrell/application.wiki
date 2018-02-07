@@ -2,26 +2,39 @@
 A step by step guide to publishing new versions of this library to maven.
 
 ## Prerequisites
+### Git SSH
 The maven release plugin needs to push. The push command is must be run from Git CMD, you must have your Github SSH key configured (Installed in Github, and the private key installed locally). You can confirm if you have your private key configured by following these instructions [[https://help.github.com/articles/checking-for-existing-ssh-keys/#platform-windows]]
-Confirm that gpg is installed by checking the version at the **Git Shell** prompt:
+
+#GPG
+
+Kleopatra and GPG are now installed as part of the gpg4win-3.0.3 install. The installation should add the "C:\Program Files (x86)\Gpg4win\..\GnuPG\bin" entry to the Path variable in the System variables section. Add the path to GPG Confirm that gpg is installed by checking the version at the **Git Shell** prompt:
 
 ```
-Microsoft Windows [Version 6.1.7601]
-Copyright (c) 2009 Microsoft Corporation.  All rights reserved.
-
 D:\Users\terabyte> gpg --version
 ```
 
 Expected output:
 
 ```
-gpg (GnuPG) 2.0.26 (Gpg4win 2.2.2)
-libgcrypt 1.6.1
-Copyright (C) 2013 Free Software Foundation, Inc.
+C:\Users\terabyte\Documents\GitHub\application>gpg --version
+gpg (GnuPG) 2.2.4
+libgcrypt 1.8.2
+Copyright (C) 2017 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <https://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+
+Home: C:/Users/terabyte/AppData/Roaming/gnupg
+Supported algorithms:
+Pubkey: RSA, ELG, DSA, ECDH, ECDSA, EDDSA
+Cipher: IDEA, 3DES, CAST5, BLOWFISH, AES, AES192, AES256, TWOFISH,
+        CAMELLIA128, CAMELLIA192, CAMELLIA256
+Hash: SHA1, RIPEMD160, SHA256, SHA384, SHA512, SHA224
+Compression: Uncompressed, ZIP, ZLIB, BZIP2
 ...
 ```
 
-Confirm the developer keys have been imported at the Git Shell prompt:
+Confirm the developer keys have been imported via Kleopatra earlier as part of the dev installation using this command at the Git Shell prompt:
 
 ```
 gpg --list-keys
