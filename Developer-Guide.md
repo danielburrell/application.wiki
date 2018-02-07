@@ -1,7 +1,8 @@
 # Publishing artifacts to Maven central.
 A step by step guide to publishing new versions of this library to maven.
 
-##Prerequisites
+## Prerequisites
+The maven release plugin needs to push. The push command is must be run from Git CMD, you must have your Github SSH key configured (Installed in Github, and the private key installed locally). You can confirm if you have your private key configured by following these instructions [[https://help.github.com/articles/checking-for-existing-ssh-keys/#platform-windows]]
 Confirm that gpg is installed by checking the version at the **Git Shell** prompt:
 
 ```
