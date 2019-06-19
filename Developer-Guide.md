@@ -5,7 +5,7 @@ A step by step guide to publishing new versions of this library to maven.
 ### Git SSH
 The maven release plugin needs to push. The push command is must be run from Git CMD, you must have your Github SSH key configured (Installed in Github, and the private key installed locally). You can confirm if you have your private key configured by following these instructions [[https://help.github.com/articles/checking-for-existing-ssh-keys/#platform-windows]]
 
-### GPG
+### GPG on Windows (see further down for mac)
 
 Kleopatra and GPG are now installed as part of the gpg4win-3.0.3 install. The installation should add the "C:\Program Files (x86)\Gpg4win\..\GnuPG\bin" entry to the Path variable in the System variables section. Add the path to GPG Confirm that gpg is installed by checking the version at the **Git Shell** prompt:
 
@@ -51,6 +51,16 @@ uid       [ultimate] Daniel Burrell (Release Owner) <daniel@solong.co.uk>
 
 If you don't see the keys present, install Kleopatra, then import the keys from secure storage.
 
+### GPG on Mac.
+```bash
+brew install gnupg
+which gpg
+gpg --version
+gpg --list-keys
+gpg --import ~/path/to/secure/storage/developer@solong.co.uk.asc 
+gpg --list-keys
+
+```
 ### Maven settings.xml
 
 Confirm your settings file is present and contains the correct login information:
