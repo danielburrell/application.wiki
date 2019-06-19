@@ -67,13 +67,18 @@ Confirm your settings file is present and contains the correct login information
 
 **D:\Users\username\\.m2\settings.xml**
 
-```
+```xml
 <settings>
   <servers>
     <server>
       <id>ossrh</id>
       <username>sonatypeusername</username>
       <password>sonatypepassword</password>
+    </server>
+    <server>
+        <id>github</id>
+        <username>daniel.burrell@gmail.com</username>
+        <privateKey>47871596033c3e91d071cd1dbfa656daf8213be4</privateKey>
     </server>
   </servers>
 </settings>
