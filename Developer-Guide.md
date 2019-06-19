@@ -78,7 +78,7 @@ Confirm your settings file is present and contains the correct login information
     <server>
         <id>github</id>
         <username>daniel.burrell@gmail.com</username>
-        <privateKey>47871596033c3e91d071cd1dbfa656daf8213be4</privateKey>
+        <privateKey>privatekey</privateKey>
     </server>
   </servers>
 </settings>
