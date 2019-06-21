@@ -1,8 +1,8 @@
 Application is a library which provides a set of standard application and configuration classes based on common usage patterns and in particular for use with the spring framework.
 
-#Quickstart
+# Quickstart
 
-##Maven
+## Maven
 ```xml
 <dependency>
     <groupId>uk.co.solong</groupId>
@@ -11,10 +11,10 @@ Application is a library which provides a set of standard application and config
 </dependency>
 ```
 
-##AutoAnnotationApplication
+## AutoAnnotationApplication
 We recommend you use the AutoAnnotationApplication class to enable you to start an application context by automatically searching for a @RootConfiguration annotated class.
 
-####Single RootConfiguration Example
+#### Single RootConfiguration Example
 Create your standard SpringConfig class and add @RootConfiguration in addition to the regular spring @Configuration annotation.
 ```java
 @Import({ PropertyPlaceholderConfig.class, ... })
@@ -47,12 +47,12 @@ Then when you use the assembly plugin, simply provide AutoAnnotationApplication 
 
 That's it! Nothing more to do!
 
-####Advanced examples
+#### Advanced examples
 More advanced examples (including handling multiple RootConfiguration classes in the same library/classpath can be found on [this advanced example page](Advanced Examples)
 
 ---
 
-##NamedAnnotationApplication
+## NamedAnnotationApplication
 The NamedAnnotationApplication starts an application when given the fully qualified name of the Root configuration class as an explicit arg parameter. The class must exist, or the application will fail.
 
 In the example below, the class com.company.config.Config is explicitly passed as a commandline argument in the maven assembler plugin.
